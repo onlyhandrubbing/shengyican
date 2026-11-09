@@ -610,7 +610,7 @@ render();
     up.textContent = j.updatedAt ? String(j.updatedAt).slice(5) + " 更新" : "";
     REMOVED = Array.isArray(j.removed) ? j.removed : [];
     const rb = document.getElementById("removed"); if (REMOVED.length){ rb.textContent = "· 下架 " + REMOVED.length + " 筆"; rb.hidden = false; }
-    fetch("api/reports", { cache: "no-store" }).then(x => x.ok ? x.json() : null).then(x => {
+    fetch("api/reports").then(x => x.ok ? x.json() : null).then(x => {
       if (!x || !Array.isArray(x.reports)) return; const c = {};
       x.reports.forEach(r => { const dd = DEALS.find(d => d.id === r.id); if (dd && dd.checked && r.ts < new Date(dd.checked + "T00:00:00+08:00").getTime()) return; if (r.reason === "已結束") c[r.id] = (c[r.id] || 0) + 1; }); RCOUNT = c; render();
     }).catch(() => {});
