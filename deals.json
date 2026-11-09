@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026/11/05 06:54",
+"updatedAt": "2026/11/09 17:04",
 "deals": [
 {
 "brand": "漢堡王",
@@ -898,8 +898,7 @@
 "src": "https://www.marieclaire.com.tw/lifestyle/taste/96393",
 "mapq": "全家便利商店",
 "people": 1,
-"id": "fm-witchfinger",
-"hot": true
+"id": "fm-witchfinger"
 },
 {
 "id": "fm-letstea-2nd",
@@ -1015,27 +1014,6 @@
 "checked": "2026-11-03"
 },
 {
-"id": "bd-ss-chicken",
-"brand": "三商炸雞",
-"cat": "炸雞",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "買灑粉棒腿，送原味胡椒咔啦雞柳條",
-"gift": "買一送一",
-"pct": 0.5,
-"how": "三商i美食 APP 會員生日券",
-"note": "品項依券面；生日當月到隔月月底",
-"src": "https://supertaste.tvbs.com.tw/food/361502",
-"mapq": "三商炸雞",
-"icon": "drumstick",
-"bday": true,
-"people": 1,
-"status": "pending"
-},
-{
 "id": "bd-sq",
 "brand": "三商巧福",
 "cat": "麵",
@@ -1053,7 +1031,8 @@
 "mapq": "三商巧福",
 "icon": "noodle",
 "bday": true,
-"people": 1
+"people": 1,
+"checked": "2026-11-09"
 },
 {
 "id": "bd-sw",
@@ -1073,7 +1052,9 @@
 "mapq": "三商鮮五丼",
 "icon": "donburi",
 "bday": true,
-"people": 1
+"people": 1,
+"status": "pending",
+"checked": "2026-11-02"
 },
 {
 "id": "bd-pcl",
@@ -1093,7 +1074,9 @@
 "mapq": "品川蘭",
 "icon": "noodle",
 "bday": true,
-"people": 1
+"people": 1,
+"status": "pending",
+"checked": "2026-11-02"
 },
 {
 "id": "bd-napoli",
@@ -1339,8 +1322,7 @@
 "note": "270 元起；冰炫風換巧克力三角派為 250 元起",
 "src": "https://supertaste.tvbs.com.tw/pack/362071",
 "mapq": "麥當勞",
-"people": 1,
-"hot": true
+"people": 1
 },
 {
 "id": "zhenzhudan-buckwheat",
@@ -1363,28 +1345,6 @@
 "people": 1,
 "added": "2026-10-22",
 "checked": "2026-10-22"
-},
-{
-"id": "tkk-monsters",
-"brand": "頂呱呱",
-"cat": "炸雞",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "UNIVERSAL MONSTERS 聯名：呱包獨享餐 195 元、呱呱包派對餐 589 元",
-"price": 195,
-"how": "門市點餐",
-"ends": "2026-11-08",
-"note": "套餐可 69 元加購青花椒鹹酥雞或呱呱雞脆骨；鑰匙圈盲袋 99 元加購",
-"src": "https://cava.tw/lifestyle/travel-food/267383",
-"mapq": "頂呱呱",
-"icon": "drumstick",
-"hot": true,
-"people": 1,
-"added": "2026-10-23",
-"checked": "2026-10-23"
 },
 {
 "id": "hilife-tsujiri",
@@ -1452,25 +1412,6 @@
 "checked": "2026-10-23"
 },
 {
-"id": "sushiro-meiji-parfait",
-"brand": "壽司郎",
-"cat": "壽司",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "明治聯名聖代：抹茶草莓或香草焦糖",
-"price": 140,
-"how": "門市點餐",
-"ends": "2026-11-08",
-"note": "拍照上傳社群可參加抽獎",
-"src": "https://ctinews.com/news/items/rbW4mVYgaL",
-"mapq": "壽司郎",
-"people": 1,
-"added": "2026-10-23",
-"checked": "2026-10-23"
-},
-{
 "id": "12hotpot-line-upgrade",
 "brand": "石二鍋",
 "cat": "火鍋",
@@ -1507,26 +1448,6 @@
 "src": "https://www.ettoday.net/news/20261021/3257993.htm",
 "mapq": "萊爾富",
 "icon": "coffee",
-"added": "2026-10-23",
-"checked": "2026-10-23"
-},
-{
-"id": "hilife-happyhour29",
-"brand": "萊爾富",
-"cat": "超商",
-"meals": [
-"早餐",
-"午餐"
-],
-"title": "週末 Happy Hour：大杯美式或拿鐵 29 元",
-"price": 29,
-"how": "週末 10:00–14:00 門市結帳",
-"ends": "2026-11-08",
-"note": "只限 10/24–25、10/31–11/1、11/7–8",
-"src": "https://www.ettoday.net/news/20261021/3257993.htm",
-"mapq": "萊爾富",
-"icon": "coffee",
-"people": 1,
 "added": "2026-10-23",
 "checked": "2026-10-23"
 },
@@ -1577,27 +1498,6 @@
 "icon": "tea",
 "added": "2026-10-23",
 "checked": "2026-10-23"
-},
-{
-"id": "bk-peanut-double",
-"brand": "漢堡王",
-"cat": "漢堡速食",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "花生雙層脆雞堡套餐（花心搗蛋派對）",
-"price": 169,
-"how": "門市點餐",
-"ends": "2026-11-08",
-"note": "雙層花生安格斯牛肉堡套餐 269 元、美式花生重磅雙牛堡套餐 289 元；兒童樂園店、機場店、科技廠店不適用",
-"src": "https://travel.udn.com/travel/story/7193/9832609",
-"mapq": "漢堡王",
-"hot": true,
-"people": 1,
-"added": "2026-10-24",
-"checked": "2026-10-24"
 },
 {
 "id": "ok-luwei-bogo",
@@ -1660,29 +1560,6 @@
 "buyName": "肯德基",
 "code": "50560",
 "ends": "2026-11-23"
-},
-{
-"id": "kfc-bogo-1123",
-"brand": "肯德基",
-"cat": "炸雞",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "爆脆無骨雞腿霸、4 塊上校雞塊、大份香酥脆薯、薯餅、中杯可樂買一送一",
-"gift": "買一送一",
-"pct": 0.5,
-"people": 2,
-"how": "門市點餐",
-"ends": "2026-11-23",
-"src": "https://www.chinatimes.com/realtimenews/20261028002191-260405",
-"mapq": "肯德基",
-"icon": "nuggets",
-"added": "2026-11-02",
-"checked": "2026-11-02",
-"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
-"buyName": "肯德基"
 },
 {
 "id": "napoli-roast6wing2",
@@ -1805,27 +1682,6 @@
 "mapq": "丸亀製麵",
 "hot": true,
 "people": 1,
-"added": "2026-11-02",
-"checked": "2026-11-02"
-},
-{
-"id": "711-premium-7plus7",
-"brand": "7-11",
-"cat": "超商",
-"meals": [
-"早餐",
-"午餐"
-],
-"title": "精品美式、精品拿鐵、精品馥芮白大杯買 7 送 7",
-"gift": "買 7 送 7",
-"pct": 0.5,
-"people": 14,
-"how": "OPENPOINT APP 行動隨時取寄杯",
-"ends": "2026-11-05",
-"note": "精品美式平均每杯 50 元",
-"src": "https://www.ettoday.net/news/20261102/3264636.htm",
-"mapq": "7-11",
-"icon": "coffee",
 "added": "2026-11-02",
 "checked": "2026-11-02"
 },
@@ -2806,28 +2662,6 @@
 "checked": "2026-11-04"
 },
 {
-"id": "fm-cherry-softserve5",
-"brand": "全家",
-"cat": "冰品",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "櫻桃巧克力霜淇淋（新口味）5 支快閃價",
-"price": 188,
-"people": 5,
-"how": "門市結帳",
-"ends": "2026-11-07",
-"note": "11/5–11/7 限定；買霜淇淋送崔始源暖心卡，限量 7 萬張",
-"src": "https://www.beauty321.com/post/73596",
-"mapq": "全家",
-"icon": "softserve",
-"hot": true,
-"added": "2026-11-05",
-"checked": "2026-11-05"
-},
-{
 "id": "fm-softserve-29-night",
 "brand": "全家",
 "cat": "冰品",
@@ -2868,37 +2702,496 @@
 "icon": "cake",
 "added": "2026-11-05",
 "checked": "2026-11-05"
+},
+{
+"id": "tkk-feast8",
+"brand": "頂呱呱",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "原味 8 塊狂歡桶（炸雞 4 塊＋雞腿 4 隻）",
+"price": 359,
+"orig": 516,
+"people": 3,
+"how": "門市點餐",
+"ends": "2026-11-11",
+"note": "辣味 8 塊 419 元；機場門市不適用",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "頂呱呱",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "kfc-50518",
+"brand": "肯德基",
+"cat": "炸雞",
+"meals": [
+"早餐",
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "薯餅 2 塊",
+"price": 40,
+"people": 2,
+"code": "50518",
+"how": "點餐報優惠代碼，或官網輸入",
+"ends": "2026-11-23",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "肯德基",
+"icon": "fries",
+"added": "2026-11-09",
+"checked": "2026-11-09",
+"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
+"buyName": "肯德基"
+},
+{
+"id": "kfc-50519",
+"brand": "肯德基",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "4 塊上校雞塊 2 份",
+"price": 49,
+"people": 2,
+"code": "50519",
+"how": "點餐報優惠代碼，或官網輸入",
+"ends": "2026-11-23",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "肯德基",
+"icon": "nuggets",
+"added": "2026-11-09",
+"checked": "2026-11-09",
+"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
+"buyName": "肯德基"
+},
+{
+"id": "kfc-50557",
+"brand": "肯德基",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "大份香酥脆薯 2 份",
+"price": 69,
+"people": 2,
+"code": "50557",
+"how": "點餐報優惠代碼，或官網輸入",
+"ends": "2026-11-23",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "肯德基",
+"icon": "fries",
+"added": "2026-11-09",
+"checked": "2026-11-09",
+"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
+"buyName": "肯德基"
+},
+{
+"id": "kfc-50556",
+"brand": "肯德基",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "爆脆無骨雞腿霸 2 塊",
+"price": 71,
+"people": 2,
+"code": "50556",
+"how": "點餐報優惠代碼，或官網輸入",
+"ends": "2026-11-23",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "肯德基",
+"added": "2026-11-09",
+"checked": "2026-11-09",
+"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
+"buyName": "肯德基"
+},
+{
+"id": "kfc-50521",
+"brand": "肯德基",
+"cat": "飲料",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "中杯百事可樂 2 杯",
+"price": 38,
+"people": 2,
+"code": "50521",
+"how": "點餐報優惠代碼，或官網輸入",
+"ends": "2026-11-23",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "肯德基",
+"icon": "soda",
+"added": "2026-11-09",
+"checked": "2026-11-09",
+"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
+"buyName": "肯德基"
+},
+{
+"id": "cp-croquette-free",
+"brand": "繼光香香雞",
+"cat": "雞排鹹酥雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "塔塔雞肉可樂餅免費送，當筆消費再 9 折",
+"gift": "免費送",
+"pct": 0.1,
+"how": "加官方 LINE 好友領兌換券到指定門市換，或在指定百貨門市憑當日滿 111 元發票兌換",
+"ends": "2026-11-25",
+"note": "共 2 萬顆送完為止；另送原味雞排 5 元折價券；21 家門市不提供兌換，確認",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "繼光香香雞",
+"icon": "cutlet",
+"people": 1,
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "ph-large199",
+"brand": "必勝客",
+"cat": "披薩",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "大披薩 3 款（醬燒鮮蛤田園、炙燒豬肉總匯、熱帶鳳梨海鮮總匯）外帶",
+"price": 199,
+"people": 3,
+"how": "PK 雙饗卡 APP 下單，外帶單點",
+"ends": "2026-11-23",
+"note": "另有 13 吋全口味外帶 5 折加購烤雞；3 個大披薩 799 元起",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "必勝客",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "ph-meter-box",
+"brand": "必勝客",
+"cat": "披薩",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "一公尺派對盒（外帶）",
+"price": 1212,
+"orig": 2199,
+"people": 6,
+"how": "門市、官網或 PK APP 外帶",
+"ends": "2026-11-16",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "必勝客",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "ss-feast5plus5",
+"brand": "三商炸雞",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "青花椒炸雞買 5 送 5",
+"price": 333,
+"orig": 675,
+"people": 3,
+"how": "門市點餐",
+"ends": "2026-12-09",
+"note": "6 塊青花椒炸雞桶 199 元；酥炸翅腿 6 隻 169 元",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "三商炸雞",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "ss-gua-bao259",
+"brand": "三商炸雞",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "炸雞 5 塊＋刈包 2 個分享組",
+"price": 259,
+"people": 2,
+"how": "門市點餐",
+"ends": "2026-12-09",
+"note": "刈包可選是拉差泡菜豬排或經典牛丼",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "三商炸雞",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "dicos-black-gold165",
+"brand": "德克士",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "黑金脆皮手槍腿，送起司鮮蔬牛肉堡或鳳梨雙牛堡",
+"price": 165,
+"how": "門市點餐",
+"ends": "2026-11-15",
+"note": "黑金咔滋雞腿堡也送一個堡 149 元；贈品送完為止",
+"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"mapq": "德克士",
+"people": 1,
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "kaneko-119-bogo",
+"brand": "金子半之助",
+"cat": "丼飯",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "主餐加 119 元升級套餐，再送下次用的主餐買一送一券",
+"price": 119,
+"how": "門市點餐",
+"ends": "2026-11-12",
+"note": "買一送一券用到 11/30；數量有限",
+"src": "https://supertaste.tvbs.com.tw/pack/362331",
+"mapq": "金子半之助",
+"icon": "donburi",
+"people": 1,
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "royalhost-2nd111",
+"brand": "樂雅樂",
+"cat": "便當",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "日式照燒雞腿或炸豬排御膳，兩人同行第 2 份 111 元",
+"price": 111,
+"people": 2,
+"how": "11:00 後內用點指定御膳",
+"ends": "2026-11-13",
+"note": "11/11–11/13；台中高鐵店不適用",
+"src": "https://supertaste.tvbs.com.tw/pack/362331",
+"mapq": "樂雅樂",
+"icon": "bento",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "chunxi-id-shrimp",
+"brand": "春囍打邊爐",
+"cat": "火鍋",
+"meals": [
+"晚餐",
+"宵夜"
+],
+"title": "身分證號碼中 1、2、6、8 任 3 碼送 30 隻蝦，4 碼送 50 隻",
+"gift": "送蝦或肉盤",
+"how": "內用消費滿 2,000 元出示身分證",
+"ends": "2026-11-30",
+"regions": [
+"高雄市",
+"台南市",
+"台中市"
+],
+"note": "也可換 10 oz 或 20 oz 肉盤",
+"src": "https://www.nownews.com/news/6890142",
+"mapq": "春囍打邊爐",
+"icon": "hotpot",
+"people": 1,
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "711-xl-americano-11plus11",
+"brand": "7-11",
+"cat": "超商",
+"meals": [
+"早餐",
+"午餐"
+],
+"title": "CITY CAFE 特大美式買 11 送 11",
+"gift": "買 11 送 11",
+"pct": 0.5,
+"people": 22,
+"how": "OPENPOINT APP 行動隨時取寄杯",
+"ends": "2026-11-12",
+"note": "平均每杯 30 元；特大厚乳拿鐵同樣買 11 送 11；每日限購 2 組",
+"src": "https://www.ettoday.net/news/20261109/3268754.htm",
+"mapq": "7-11",
+"icon": "coffee",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "711-monday-2for99",
+"brand": "7-11",
+"cat": "超商",
+"meals": [
+"早餐",
+"午餐"
+],
+"title": "週一快樂咖啡日：大杯燕麥拿鐵等任選 2 杯",
+"price": 99,
+"people": 2,
+"how": "每週一在 OPENPOINT APP 行動隨時取購買",
+"ends": "2026-11-30",
+"note": "11/9、11/16、11/23、11/30",
+"src": "https://www.ettoday.net/news/20261109/3268754.htm",
+"mapq": "7-11",
+"icon": "coffee",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "hilife-11plus11",
+"brand": "萊爾富",
+"cat": "超商",
+"meals": [
+"早餐",
+"午餐"
+],
+"title": "Hi café 特大杯美式、大杯重乳拿鐵買 11 送 11",
+"gift": "買 11 送 11",
+"pct": 0.5,
+"people": 22,
+"how": "Hi-Life VIP APP 寄杯",
+"ends": "2026-11-12",
+"note": "11/10 起；平均每杯 30～35 元；每日限購 2 組",
+"src": "https://www.ettoday.net/news/20261109/3268754.htm",
+"mapq": "萊爾富",
+"icon": "coffee",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "hilife-1111-eggs",
+"brand": "萊爾富",
+"cat": "超商",
+"meals": [
+"早餐",
+"午餐"
+],
+"title": "大杯美式 38 杯＋茶葉蛋 38 顆",
+"price": 1111,
+"people": 38,
+"how": "Hi-Life VIP APP",
+"ends": "2026-12-08",
+"note": "11/11 起；大杯拿鐵 30 杯＋茶葉蛋 30 顆也是 1,111 元",
+"src": "https://www.ettoday.net/news/20261109/3268754.htm",
+"mapq": "萊爾富",
+"icon": "coffee",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "simplemart-5plus5",
+"brand": "美廉社",
+"cat": "超商",
+"meals": [
+"早餐",
+"午餐"
+],
+"title": "大杯美式買 5 送 5",
+"gift": "買 5 送 5",
+"pct": 0.5,
+"people": 10,
+"how": "美廉社 APP",
+"ends": "2026-11-24",
+"note": "平均每杯約 23 元；茶葉蛋 30 顆 199 元也在 APP",
+"src": "https://www.ettoday.net/news/20261109/3268754.htm",
+"mapq": "美廉社",
+"icon": "coffee",
+"added": "2026-11-09",
+"checked": "2026-11-09"
+},
+{
+"id": "coco-pikmin",
+"brand": "CoCo都可",
+"cat": "飲料",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "皮克敏聯名：門市限定金色花苗，可培育咖啡杯皮克敏",
+"gift": "聯名",
+"how": "到 CoCo 門市開啟皮克敏遊戲",
+"ends": "2026-11-22",
+"note": "有機會獲得，不保證；11/11 百香雙響炮 L 買一送一 2 杯 75 元（官方 LINE 領券）",
+"src": "https://www.marieclaire.com.tw/lifestyle/taste/96953",
+"mapq": "CoCo都可",
+"icon": "tea",
+"hot": true,
+"people": 1,
+"added": "2026-11-09",
+"checked": "2026-11-09"
 }
 ],
 "removed": [
 {
 "brand": "三商炸雞",
-"title": "炸雞桶買 5 送 5（10 塊）",
-"why": "已過期"
-},
-{
-"brand": "三商炸雞",
-"title": "刈包＋雞翅＋飲料個人套餐",
-"why": "已過期"
-},
-{
-"brand": "三商炸雞",
-"title": "青花椒炸雞 6 塊",
-"why": "已過期"
-},
-{
-"brand": "德克士",
-"title": "5 塊炸雞桶 5 折券 2 張（原味、辣味各一）",
+"title": "買灑粉棒腿，送原味胡椒咔啦雞柳條",
 "why": "查不到最新消息"
 },
 {
-"brand": "全家",
-"title": "大杯單品美式、單品拿鐵買一送一",
+"brand": "頂呱呱",
+"title": "UNIVERSAL MONSTERS 聯名：呱包獨享餐 195 元、呱呱包派對餐 589 元",
+"why": "已過期"
+},
+{
+"brand": "壽司郎",
+"title": "明治聯名聖代：抹茶草莓或香草焦糖",
+"why": "已過期"
+},
+{
+"brand": "萊爾富",
+"title": "週末 Happy Hour：大杯美式或拿鐵 29 元",
+"why": "已過期"
+},
+{
+"brand": "漢堡王",
+"title": "花生雙層脆雞堡套餐（花心搗蛋派對）",
+"why": "已過期"
+},
+{
+"brand": "肯德基",
+"title": "爆脆無骨雞腿霸、4 塊上校雞塊、大份香酥脆薯、薯餅、中杯可樂買一送一",
+"why": "改列成各品項的優惠代碼"
+},
+{
+"brand": "7-11",
+"title": "精品美式、精品拿鐵、精品馥芮白大杯買 7 送 7",
 "why": "已過期"
 },
 {
 "brand": "全家",
-"title": "日本稻荷壽司 69 折（壽司日）",
+"title": "櫻桃巧克力霜淇淋（新口味）5 支快閃價",
 "why": "已過期"
 }
 ]
