@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026/11/16 17:38",
+"updatedAt": "2026/11/23 14:32",
 "deals": [
 {
 "brand": "全家",
@@ -76,23 +76,6 @@
 "note": "新竹湖口、台北光復、台北復興南等少數門市不適用",
 "buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
 "buyName": "肯德基"
-},
-{
-"brand": "麥當勞",
-"cat": "漢堡速食",
-"ends": "2026-11-18",
-"gift": "送冰淇淋",
-"how": "門市用記名悠遊卡付款，兌換券進悠遊付票夾",
-"mapq": "麥當勞",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"people": 1,
-"src": "https://www.mcdonalds.com/tw/zh-tw/whats-hot.html",
-"title": "記名悠遊卡付款滿 150 元送小蛋捲冰淇淋",
-"id": "mcd-easycard"
 },
 {
 "brand": "肯德基",
@@ -1044,70 +1027,6 @@
 "people": 1
 },
 {
-"id": "zhenzhudan-buckwheat",
-"brand": "珍煮丹",
-"cat": "飲料",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "秋季限定蕎麥系列：黑糖海鹽麥麥、蕎麥咖啡凍奶茶、可可蕎麥奶",
-"price": 60,
-"how": "門市點餐",
-"ends": "2027-01-05",
-"note": "中杯 60 元起，百貨店價格高 5 元；杯裡放整包蕎麥茶包",
-"src": "https://n.yam.com/Article/20261021120463",
-"mapq": "珍煮丹",
-"icon": "tea",
-"hot": true,
-"people": 1,
-"added": "2026-10-22",
-"checked": "2026-10-22"
-},
-{
-"id": "sq-coffee-pork-rice",
-"brand": "三商巧福",
-"cat": "便當",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "咖啡豬棒飯（台灣咖啡節聯名）",
-"price": 139,
-"orig": 170,
-"how": "門市點餐",
-"ends": "2026-11-17",
-"note": "點新品送抽獎券",
-"src": "https://travel.udn.com/travel/story/7193/9811051",
-"mapq": "三商巧福",
-"icon": "bento",
-"people": 1,
-"added": "2026-10-23",
-"checked": "2026-10-23"
-},
-{
-"id": "sq-coffee-pork-noodle",
-"brand": "三商巧福",
-"cat": "麵",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "咖啡豬棒麵（台灣咖啡節聯名）",
-"price": 159,
-"orig": 185,
-"how": "門市點餐",
-"ends": "2026-11-17",
-"note": "點新品送抽獎券",
-"src": "https://travel.udn.com/travel/story/7193/9811051",
-"mapq": "三商巧福",
-"icon": "noodle",
-"people": 1,
-"added": "2026-10-23",
-"checked": "2026-10-23"
-},
-{
 "id": "12hotpot-line-upgrade",
 "brand": "石二鍋",
 "cat": "火鍋",
@@ -1671,50 +1590,6 @@
 "buyName": "肯德基"
 },
 {
-"id": "kfc-50563",
-"brand": "肯德基",
-"cat": "炸雞",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "咔啦脆雞 6 塊＋原味蛋撻 2 顆（分享餐）",
-"price": 299,
-"people": 3,
-"code": "50563",
-"how": "點餐報優惠代碼，或官網輸入",
-"ends": "2026-11-16",
-"src": "https://supertaste.tvbs.com.tw/pack/362231",
-"mapq": "肯德基",
-"added": "2026-11-04",
-"checked": "2026-11-04",
-"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
-"buyName": "肯德基"
-},
-{
-"id": "kfc-50564",
-"brand": "肯德基",
-"cat": "炸雞",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "爆脆雞腿霸 6 塊＋南洋沾醬＋原味蛋撻 2 顆（分享餐）",
-"price": 299,
-"people": 3,
-"code": "50564",
-"how": "點餐報優惠代碼，或官網輸入",
-"ends": "2026-11-16",
-"src": "https://supertaste.tvbs.com.tw/pack/362231",
-"mapq": "肯德基",
-"added": "2026-11-04",
-"checked": "2026-11-04",
-"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
-"buyName": "肯德基"
-},
-{
 "id": "kfc-16125",
 "brand": "肯德基",
 "cat": "甜點",
@@ -2088,26 +1963,6 @@
 "checked": "2026-11-09"
 },
 {
-"id": "ph-meter-box",
-"brand": "必勝客",
-"cat": "披薩",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "一公尺派對盒（外帶）",
-"price": 1212,
-"orig": 2199,
-"people": 6,
-"how": "門市、官網或 PK APP 外帶",
-"ends": "2026-11-16",
-"src": "https://www.ettoday.net/news/20261108/3267779.htm",
-"mapq": "必勝客",
-"added": "2026-11-09",
-"checked": "2026-11-09"
-},
-{
 "id": "ss-feast5plus5",
 "brand": "三商炸雞",
 "cat": "炸雞",
@@ -2231,28 +2086,6 @@
 "src": "https://www.ettoday.net/news/20261109/3268754.htm",
 "mapq": "美廉社",
 "icon": "coffee",
-"added": "2026-11-09",
-"checked": "2026-11-09"
-},
-{
-"id": "coco-pikmin",
-"brand": "CoCo都可",
-"cat": "飲料",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "皮克敏聯名：門市限定金色花苗，可培育咖啡杯皮克敏",
-"gift": "聯名",
-"how": "到 CoCo 門市開啟皮克敏遊戲",
-"ends": "2026-11-22",
-"note": "有機會獲得，不保證；11/11 百香雙響炮 L 買一送一 2 杯 75 元（官方 LINE 領券）",
-"src": "https://www.marieclaire.com.tw/lifestyle/taste/96953",
-"mapq": "CoCo都可",
-"icon": "tea",
-"hot": true,
-"people": 1,
 "added": "2026-11-09",
 "checked": "2026-11-09"
 },
@@ -2463,219 +2296,44 @@
 ],
 "removed": [
 {
-"brand": "漢堡王",
-"title": "滿 299 元送中洋蔥圈＋中可樂",
-"why": "已過期"
-},
-{
-"brand": "漢堡王",
-"title": "4 塊雞塊買一送一",
-"why": "已過期"
-},
-{
-"brand": "漢堡王",
-"title": "1+1 自由配：洋蔥圈／薯條／4 塊雞塊任選＋小飲料",
-"why": "已過期"
-},
-{
-"brand": "漢堡王",
-"title": "1+1 自由配：花生培根牛肉堡／小華堡＋小飲料或小薯",
-"why": "已過期"
-},
-{
-"brand": "金子半之助",
-"title": "主餐升級套餐，送下次用的買一送一券",
-"why": "已過期"
-},
-{
-"brand": "頂呱呱",
-"title": "9 塊炸雞桶",
-"why": "momo 已下架"
-},
-{
 "brand": "麥當勞",
-"title": "豬肉滿福堡加蛋＋冰經典美式咖啡",
-"why": "momo 已下架"
-},
-{
-"brand": "麥當勞",
-"title": "大麥克＋勁辣雞腿堡＋6 塊雞塊＋中薯 2＋中可樂 2",
-"why": "momo 已下架"
-},
-{
-"brand": "麥當勞",
-"title": "麥脆雞腿 4 塊＋6 塊雞塊＋中杯可樂 2 杯",
-"why": "momo 已下架"
-},
-{
-"brand": "麥當勞",
-"title": "麥香魚＋4 塊雞塊＋大薯＋中杯檸檬紅茶",
-"why": "momo 已下架"
-},
-{
-"brand": "摩斯漢堡",
-"title": "摩斯豬排堡＋月亮薯條＋大杯冰紅茶",
-"why": "momo 已下架"
-},
-{
-"brand": "漢堡王",
-"title": "指定漢堡任選 2 個",
+"title": "記名悠遊卡付款滿 150 元送小蛋捲冰淇淋",
 "why": "已過期"
 },
 {
-"brand": "漢堡王",
-"title": "雙人分享餐（5 款任選）",
+"brand": "三商巧福",
+"title": "咖啡豬棒飯（台灣咖啡節聯名）",
+"why": "已過期"
+},
+{
+"brand": "三商巧福",
+"title": "咖啡豬棒麵（台灣咖啡節聯名）",
+"why": "已過期"
+},
+{
+"brand": "肯德基",
+"title": "咔啦脆雞 6 塊＋原味蛋撻 2 顆（分享餐）",
+"why": "已過期"
+},
+{
+"brand": "肯德基",
+"title": "爆脆雞腿霸 6 塊＋南洋沾醬＋原味蛋撻 2 顆（分享餐）",
+"why": "已過期"
+},
+{
+"brand": "必勝客",
+"title": "一公尺派對盒（外帶）",
 "why": "已過期"
 },
 {
 "brand": "CoCo都可",
-"title": "芒果綠茶、茉香奶綠凍、粉粿椰奶拿鐵買一送一（大杯）",
+"title": "皮克敏聯名：門市限定金色花苗，可培育咖啡杯皮克敏",
 "why": "已過期"
 },
 {
-"brand": "全家",
-"title": "買霜淇淋加 10 元換巫婆手指餅乾",
-"why": "已過期"
-},
-{
-"brand": "全家",
-"title": "Let's Tea 全品項，第 2 杯 8 折",
-"why": "已過期"
-},
-{
-"brand": "OKmart",
-"title": "OK CAFE 指定風味飲品任選 2 杯",
-"why": "已過期"
-},
-{
-"brand": "萊爾富",
-"title": "辻利茶舖聯名：中杯抹茶歐蕾、焙茶歐蕾任選買一送一",
-"why": "已過期"
-},
-{
-"brand": "萊爾富",
-"title": "Hi café 特大杯美式、重乳拿鐵等買一送一",
-"why": "已過期"
-},
-{
-"brand": "萊爾富",
-"title": "大杯泰式奶茶",
-"why": "已過期"
-},
-{
-"brand": "拿坡里",
-"title": "烤雞 6 塊＋普羅旺斯烤雞翅 2 隻",
-"why": "已過期"
-},
-{
-"brand": "鶴茶樓",
-"title": "純茶第二杯半價",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "苗栗縣限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "彰化縣限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "雲林縣限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "南投縣限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "台南市限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "屏東縣限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "宜蘭縣限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "基隆市限定：外送滿 149 元 75 折（最高折 40 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "花蓮縣限定：外送滿 149 元 75 折（最高折 40 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "台東縣限定：外送滿 149 元 75 折（最高折 40 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "澎湖縣限定：外送滿 149 元 75 折（最高折 40 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "金門縣限定：外送滿 149 元 75 折（最高折 40 元）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "嘉義市、嘉義縣限定：外送滿 149 元 6 折（最高折 60 元）",
-"why": "已過期"
-},
-{
-"brand": "7-11",
-"title": "指定商品任 4 件 75 折",
-"why": "已過期"
-},
-{
-"brand": "全家",
-"title": "minimore 甜點全品項任兩件 69 折",
-"why": "已過期"
-},
-{
-"brand": "頂呱呱",
-"title": "原味 8 塊狂歡桶（炸雞 4 塊＋雞腿 4 隻）",
-"why": "已過期"
-},
-{
-"brand": "德克士",
-"title": "黑金脆皮手槍腿，送起司鮮蔬牛肉堡或鳳梨雙牛堡",
-"why": "已過期"
-},
-{
-"brand": "金子半之助",
-"title": "主餐加 119 元升級套餐，再送下次用的主餐買一送一券",
-"why": "已過期"
-},
-{
-"brand": "樂雅樂",
-"title": "日式照燒雞腿或炸豬排御膳，兩人同行第 2 份 111 元",
-"why": "已過期"
-},
-{
-"brand": "7-11",
-"title": "CITY CAFE 特大美式買 11 送 11",
-"why": "已過期"
-},
-{
-"brand": "萊爾富",
-"title": "Hi café 特大杯美式、大杯重乳拿鐵買 11 送 11",
-"why": "已過期"
+"brand": "珍煮丹",
+"title": "秋季限定蕎麥系列：黑糖海鹽麥麥、蕎麥咖啡凍奶茶、可可蕎麥奶",
+"why": "話題已退燒"
 }
 ]
 }
