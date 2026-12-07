@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026/11/30 14:32",
+"updatedAt": "2026/12/07 14:32",
 "deals": [
 {
 "brand": "全家",
@@ -919,52 +919,6 @@
 "people": 1
 },
 {
-"id": "12hotpot-line-upgrade",
-"brand": "石二鍋",
-"cat": "火鍋",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "火鍋套餐免費升級盤（加 LINE 好友領券）",
-"gift": "免費升級",
-"how": "11/30 前加石二鍋官方 LINE 新好友領券，內用點套餐使用",
-"ends": "2026-11-30",
-"note": "券可用到 12/31，每份套餐限用 1 張",
-"src": "https://supertaste.tvbs.com.tw/food/362074",
-"mapq": "石二鍋",
-"people": 1,
-"added": "2026-10-23",
-"checked": "2026-10-23"
-},
-{
-"id": "zhenzhudan-tea69",
-"brand": "珍煮丹",
-"cat": "飲料",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "大杯純茶任選 2 杯 69 元",
-"price": 69,
-"people": 2,
-"how": "門市點餐",
-"ends": "2026-11-30",
-"regions": [
-"雲林縣",
-"嘉義縣",
-"屏東縣",
-"台南市",
-"高雄市"
-],
-"note": "限南部指定門市，高雄漢神巨蛋、台南誠品店除外；請向門市確認",
-"src": "https://www.nownews.com/news/6885170",
-"mapq": "珍煮丹",
-"icon": "tea",
-"added": "2026-10-23",
-"checked": "2026-10-23"
-},
-{
 "id": "marugame-dandan",
 "brand": "丸亀製麵",
 "cat": "麵",
@@ -978,75 +932,9 @@
 "note": "大碗 169 元；期間限定，售完為止",
 "src": "https://supertaste.tvbs.com.tw/food/362227",
 "mapq": "丸亀製麵",
-"hot": true,
 "people": 1,
 "added": "2026-11-02",
 "checked": "2026-11-16"
-},
-{
-"id": "marugame-eggy",
-"brand": "丸亀製麵",
-"cat": "麵",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "蛋仔派對聯名套餐：豆皮烏龍麵＋炸雞＋炸白身魚",
-"price": 209,
-"how": "門市點餐",
-"ends": "2026-12-06",
-"note": "11/3 起，附虛寶卡和鑰匙圈，數量有限",
-"src": "https://supertaste.tvbs.com.tw/food/362227",
-"mapq": "丸亀製麵",
-"hot": true,
-"people": 1,
-"added": "2026-11-02",
-"checked": "2026-11-02"
-},
-{
-"id": "coco-2for85",
-"brand": "CoCo都可",
-"cat": "飲料",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "可可甜心珍奶、葡萄柚果粒茶等 4 款大杯任選 2 杯",
-"price": 85,
-"people": 2,
-"how": "LINE 搜尋「都可訂」領好友券",
-"ends": "2026-11-30",
-"note": "每人最多 6 張券",
-"src": "https://news.tvbs.com.tw/life/4043447",
-"mapq": "CoCo都可",
-"icon": "tea",
-"added": "2026-11-02",
-"checked": "2026-11-02"
-},
-{
-"id": "ue-pickup-first",
-"brand": "Uber Eats",
-"cat": "外送",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "首筆外帶自取滿 149 元 4 折（單筆最高折 90 元）",
-"gift": "自取 4 折",
-"pct": 0.6,
-"how": "Uber Eats 選外帶自取，結帳輸入代碼",
-"code": "自取好省",
-"ends": "2026-11-30",
-"note": "只限第一次自取訂單",
-"src": "https://kb56.tw/uber-eats-coupon/",
-"mapq": "Uber Eats",
-"people": 1,
-"added": "2026-11-02",
-"checked": "2026-11-02",
-"buy": "https://vbtrax.com/track/clicks/4127/c627c2bc9b0428dcfe8dec23d62e9e44256d49c063b2a0f90361b00271401de3c021e7e5593c99616c?subid_1=shengyican",
-"buyName": "Uber Eats"
 },
 {
 "id": "momo-kfc-14816138",
@@ -1281,35 +1169,9 @@
 "src": "https://travel.udn.com/travel/story/7186/9837076",
 "mapq": "7-11",
 "icon": "softserve",
-"hot": true,
 "people": 1,
 "added": "2026-11-03",
 "checked": "2026-11-03"
-},
-{
-"id": "kfc-16125",
-"brand": "肯德基",
-"cat": "甜點",
-"meals": [
-"早餐",
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "原味蛋撻＋小杯冰無糖綠茶",
-"price": 50,
-"orig": 82,
-"code": "16125",
-"how": "點餐報優惠代碼，或官網輸入",
-"ends": "2026-11-30",
-"note": "部分門市不適用，確認",
-"src": "https://info.talk.tw/kfc-coupon/",
-"mapq": "肯德基",
-"people": 1,
-"added": "2026-11-04",
-"checked": "2026-11-04",
-"buy": "https://twshop4coupon.com/track/clicks/9452/c627c2bc9b0720d8fe82ec23d62e9e44256d49c063b2a0f90e64b70771401de3c021e7e5593c99616c",
-"buyName": "肯德基"
 },
 {
 "id": "kfc-16866",
@@ -1398,26 +1260,6 @@
 "checked": "2026-11-04"
 },
 {
-"id": "fm-softserve-29-night",
-"brand": "全家",
-"cat": "冰品",
-"meals": [
-"晚餐",
-"宵夜"
-],
-"title": "霜淇淋晚間單支 29 元",
-"price": 29,
-"how": "每天 17:00–20:59 門市結帳",
-"ends": "2026-12-04",
-"note": "11/11 起",
-"src": "https://www.beauty321.com/post/73596",
-"mapq": "全家",
-"icon": "softserve",
-"people": 1,
-"added": "2026-11-05",
-"checked": "2026-11-05"
-},
-{
 "id": "ss-feast5plus5",
 "brand": "三商炸雞",
 "cat": "炸雞",
@@ -1459,51 +1301,6 @@
 "checked": "2026-11-09"
 },
 {
-"id": "chunxi-id-shrimp",
-"brand": "春囍打邊爐",
-"cat": "火鍋",
-"meals": [
-"晚餐",
-"宵夜"
-],
-"title": "身分證號碼中 1、2、6、8 任 3 碼送 30 隻蝦，4 碼送 50 隻",
-"gift": "送蝦或肉盤",
-"how": "內用消費滿 2,000 元出示身分證",
-"ends": "2026-11-30",
-"regions": [
-"高雄市",
-"台南市",
-"台中市"
-],
-"note": "也可換 10 oz 或 20 oz 肉盤",
-"src": "https://www.nownews.com/news/6890142",
-"mapq": "春囍打邊爐",
-"icon": "hotpot",
-"people": 1,
-"added": "2026-11-09",
-"checked": "2026-11-09"
-},
-{
-"id": "711-monday-2for99",
-"brand": "7-11",
-"cat": "超商",
-"meals": [
-"早餐",
-"午餐"
-],
-"title": "週一快樂咖啡日：大杯燕麥拿鐵等任選 2 杯",
-"price": 99,
-"people": 2,
-"how": "每週一在 OPENPOINT APP 行動隨時取購買",
-"ends": "2026-11-30",
-"note": "11/9、11/16、11/23、11/30",
-"src": "https://www.ettoday.net/news/20261109/3268754.htm",
-"mapq": "7-11",
-"icon": "coffee",
-"added": "2026-11-09",
-"checked": "2026-11-09"
-},
-{
 "id": "hilife-1111-eggs",
 "brand": "萊爾富",
 "cat": "超商",
@@ -1522,266 +1319,77 @@
 "icon": "coffee",
 "added": "2026-11-09",
 "checked": "2026-11-09"
-},
-{
-"id": "mos-tartar-tea79",
-"brand": "摩斯漢堡",
-"cat": "漢堡速食",
-"meals": [
-"早餐",
-"午餐",
-"晚餐"
-],
-"title": "黃金塔塔鱈魚堡＋大杯冰紅茶",
-"price": 79,
-"how": "門市點餐",
-"ends": "2026-11-30",
-"src": "https://www.mirrormedia.mg/external/setn_1935004",
-"mapq": "摩斯漢堡",
-"icon": "burger",
-"people": 1,
-"added": "2026-11-16",
-"checked": "2026-11-16"
-},
-{
-"id": "mos-ginger-pearl89",
-"brand": "摩斯漢堡",
-"cat": "漢堡速食",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "超級大麥薑燒珍珠堡＋大杯冰紅茶",
-"price": 89,
-"how": "門市點餐",
-"ends": "2026-11-30",
-"src": "https://www.mirrormedia.mg/external/setn_1935004",
-"mapq": "摩斯漢堡",
-"icon": "burger",
-"people": 1,
-"added": "2026-11-16",
-"checked": "2026-11-16"
-},
-{
-"id": "mos-shrimp-tea99",
-"brand": "摩斯漢堡",
-"cat": "漢堡速食",
-"meals": [
-"午餐",
-"晚餐"
-],
-"title": "摩斯炸蝦堡＋大杯冰紅茶",
-"price": 99,
-"how": "門市點餐",
-"ends": "2026-11-30",
-"src": "https://www.mirrormedia.mg/external/setn_1935004",
-"mapq": "摩斯漢堡",
-"icon": "burger",
-"people": 1,
-"added": "2026-11-16",
-"checked": "2026-11-16"
-},
-{
-"id": "mos-drink-plus10",
-"brand": "摩斯漢堡",
-"cat": "飲料",
-"meals": [
-"早餐",
-"午餐",
-"晚餐"
-],
-"title": "指定飲料加 10 元多一杯",
-"price": 10,
-"people": 2,
-"how": "門市點購指定飲料",
-"ends": "2026-11-30",
-"src": "https://travel.udn.com/travel/story/7193/9868338",
-"mapq": "摩斯漢堡",
-"icon": "tea",
-"added": "2026-11-16",
-"checked": "2026-11-16"
-},
-{
-"id": "makutea-fp80",
-"brand": "麻古茶坊",
-"cat": "外送",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "foodpanda 全品項滿 260 元折 80 元",
-"price": 80,
-"code": "爽爽送",
-"how": "foodpanda 結帳輸入優惠碼",
-"ends": "2026-11-30",
-"src": "https://travel.udn.com/travel/story/7193/9868338",
-"mapq": "麻古茶坊",
-"icon": "tea",
-"people": 1,
-"added": "2026-11-16",
-"checked": "2026-11-16"
 }
 ],
 "removed": [
 {
-"brand": "21風味館",
-"title": "雞汁拌麵（31 週年價）",
+"brand": "石二鍋",
+"title": "火鍋套餐免費升級盤（加 LINE 好友領券）",
 "why": "已過期"
 },
 {
-"brand": "21風味館",
-"title": "雞汁風味飯（31 週年價）",
+"brand": "珍煮丹",
+"title": "大杯純茶任選 2 杯 69 元",
 "why": "已過期"
 },
 {
-"brand": "21風味館",
-"title": "地瓜薯條（中）（31 週年價）",
-"why": "已過期"
-},
-{
-"brand": "21風味館",
-"title": "紫薯 QQ（31 週年價）",
-"why": "已過期"
-},
-{
-"brand": "21風味館",
-"title": "經典炸雞桶 5 入",
-"why": "已過期"
-},
-{
-"brand": "麥當勞",
-"title": "萬聖節黑特餐：松露黑堡＋海苔搖搖薯條＋黑森林冰炫風＋38 元飲品",
-"why": "已過期"
-},
-{
-"brand": "OKmart",
-"title": "冷凍滷味三杯米血、醬燒豆干買一送一",
-"why": "已過期"
-},
-{
-"brand": "OKmart",
-"title": "三明治 6 款任選＋大杯美式",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "咔啦脆雞 2 塊＋原味蛋撻 1 顆（個人餐）",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "原味蛋撻 11 元（11.11 美食節限量券）",
-"why": "已過期"
-},
-{
-"brand": "必勝客",
-"title": "個人披薩 11 元、9 吋小披薩 111 元（11.11 美食節限量券）",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "咔啦脆雞＋無糖綠茶（隨饗券）",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "每週三外帶自取滿 149 元 5 折",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "青花椒香麻脆雞 2 塊＋小杯冰無糖綠茶（個人餐）",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "上校雞塊 8 塊＋原味蛋撻 2 顆（個人餐）",
-"why": "已過期"
-},
-{
-"brand": "達美樂",
-"title": "大披薩買大送大（外帶）",
-"why": "已過期"
-},
-{
-"brand": "達美樂",
-"title": "精選大披薩（外帶）",
-"why": "已過期"
-},
-{
-"brand": "達美樂",
-"title": "經典大披薩 3 個",
-"why": "已過期"
-},
-{
-"brand": "美廉社",
-"title": "特大杯經典美式＋日本風味餅乾",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "薯餅 2 塊",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "4 塊上校雞塊 2 份",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "大份香酥脆薯 2 份",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "爆脆無骨雞腿霸 2 塊",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "中杯百事可樂 2 杯",
-"why": "已過期"
-},
-{
-"brand": "繼光香香雞",
-"title": "塔塔雞肉可樂餅免費送，當筆消費再 9 折",
-"why": "已過期"
-},
-{
-"brand": "必勝客",
-"title": "大披薩 3 款（醬燒鮮蛤田園、炙燒豬肉總匯、熱帶鳳梨海鮮總匯）外帶",
-"why": "已過期"
-},
-{
-"brand": "美廉社",
-"title": "大杯美式買 5 送 5",
-"why": "已過期"
-},
-{
-"brand": "必勝客",
-"title": "經典個人披薩＋點心＋飲料",
-"why": "已過期"
-},
-{
-"brand": "必勝客",
-"title": "抹茶可可 QQ 球買一送一",
-"why": "已過期"
-},
-{
-"brand": "7-11",
-"title": "平日晚上 21:00～24:00 指定飲料買一送一",
+"brand": "丸亀製麵",
+"title": "蛋仔派對聯名套餐：豆皮烏龍麵＋炸雞＋炸白身魚",
 "why": "已過期"
 },
 {
 "brand": "CoCo都可",
-"title": "西西里手搗檸檬美式、生椰職人拿鐵等 5 款咖啡買一送一",
+"title": "可可甜心珍奶、葡萄柚果粒茶等 4 款大杯任選 2 杯",
 "why": "已過期"
 },
 {
-"brand": "MAGiC TOUCH 点爭鮮",
-"title": "壽司等 20 款指定品項買一送一（同品項）",
+"brand": "Uber Eats",
+"title": "首筆外帶自取滿 149 元 4 折（單筆最高折 90 元）",
+"why": "已過期"
+},
+{
+"brand": "肯德基",
+"title": "原味蛋撻＋小杯冰無糖綠茶",
+"why": "已過期"
+},
+{
+"brand": "全家",
+"title": "霜淇淋晚間單支 29 元",
+"why": "已過期"
+},
+{
+"brand": "春囍打邊爐",
+"title": "身分證號碼中 1、2、6、8 任 3 碼送 30 隻蝦，4 碼送 50 隻",
+"why": "已過期"
+},
+{
+"brand": "7-11",
+"title": "週一快樂咖啡日：大杯燕麥拿鐵等任選 2 杯",
+"why": "已過期"
+},
+{
+"brand": "摩斯漢堡",
+"title": "黃金塔塔鱈魚堡＋大杯冰紅茶",
+"why": "已過期"
+},
+{
+"brand": "摩斯漢堡",
+"title": "超級大麥薑燒珍珠堡＋大杯冰紅茶",
+"why": "已過期"
+},
+{
+"brand": "摩斯漢堡",
+"title": "摩斯炸蝦堡＋大杯冰紅茶",
+"why": "已過期"
+},
+{
+"brand": "摩斯漢堡",
+"title": "指定飲料加 10 元多一杯",
+"why": "已過期"
+},
+{
+"brand": "麻古茶坊",
+"title": "foodpanda 全品項滿 260 元折 80 元",
 "why": "已過期"
 }
 ]
