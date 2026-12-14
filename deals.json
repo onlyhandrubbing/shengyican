@@ -1,38 +1,6 @@
 {
-"updatedAt": "2026/12/07 14:32",
+"updatedAt": "2026/12/14 14:36",
 "deals": [
-{
-"brand": "全家",
-"cat": "超商",
-"ends": "2026-12-08",
-"how": "門市直接購買",
-"mapq": "全家便利商店",
-"meals": [
-"早餐"
-],
-"orig": 51,
-"people": 1,
-"price": 39,
-"src": "https://www.ettoday.net/news/20261012/3253137.htm",
-"title": "2 顆茶葉蛋＋小杯熱美式",
-"id": "fm-egg-americano"
-},
-{
-"brand": "全家",
-"cat": "超商",
-"ends": "2026-12-08",
-"how": "門市直接購買",
-"mapq": "全家便利商店",
-"meals": [
-"早餐"
-],
-"orig": 61,
-"people": 1,
-"price": 49,
-"src": "https://www.ettoday.net/news/20261012/3253137.htm",
-"title": "2 顆茶葉蛋＋小杯熱拿鐵",
-"id": "fm-egg-latte"
-},
 {
 "brand": "肯德基",
 "cat": "漢堡速食",
@@ -94,7 +62,7 @@
 "src": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14796463",
 "title": "原味蛋撻 6 入＋青花椒香麻脆雞",
 "id": "momo-kfc-14796463",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -114,7 +82,7 @@
 "src": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14816136",
 "title": "冰奶茶買一送一",
 "id": "momo-kfc-14816136",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -133,7 +101,7 @@
 "src": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14816152",
 "title": "咔啦脆雞＋原味蛋撻",
 "id": "momo-kfc-14816152",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -151,7 +119,7 @@
 "src": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15627575",
 "title": "原味脆雞堡套餐（早餐時段可用）",
 "id": "momo-kfc-15627575",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -168,7 +136,7 @@
 "src": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15627577",
 "title": "原味脆雞堡＋花生起司蛋堡＋飲料 2 杯",
 "id": "momo-kfc-15627577",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -188,7 +156,7 @@
 "src": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=15711895",
 "title": "原味蛋撻 6 入＋上校雞塊 4 塊",
 "id": "momo-kfc-15711895",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "頂呱呱",
@@ -206,7 +174,7 @@
 "src": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=14965180",
 "title": "原味炸雞 1 塊",
 "id": "momo-tkk-14965180",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "摩斯漢堡",
@@ -257,7 +225,7 @@
 "buyName": "momo",
 "mapq": "摩斯漢堡",
 "id": "momo-mos-15039742",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "摩斯漢堡",
@@ -275,7 +243,7 @@
 "buyName": "momo",
 "mapq": "摩斯漢堡",
 "id": "momo-mos-15760882",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -292,7 +260,7 @@
 "buyName": "momo",
 "mapq": "肯德基",
 "id": "momo-kfc-14816149",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -310,7 +278,7 @@
 "buyName": "momo",
 "mapq": "肯德基",
 "id": "momo-kfc-15627584",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "摩斯漢堡",
@@ -328,7 +296,7 @@
 "buyName": "momo",
 "mapq": "摩斯漢堡",
 "id": "momo-mos-15760883",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "早安美芝城",
@@ -503,7 +471,7 @@
 "buyName": "momo",
 "mapq": "哈根達斯",
 "id": "momo-hd-15711885",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "哈根達斯",
@@ -524,7 +492,7 @@
 "buyName": "momo",
 "mapq": "哈根達斯",
 "id": "momo-hd-15711886",
-"checked": "2026-11-16"
+"checked": "2026-12-14"
 },
 {
 "brand": "肯德基",
@@ -763,7 +731,8 @@
 "src": "https://info.talk.tw/2026birthday/",
 "mapq": "爭鮮",
 "bday": true,
-"people": 1
+"people": 1,
+"checked": "2026-12-14"
 },
 {
 "id": "bd-zhujian",
@@ -780,7 +749,8 @@
 "src": "https://info.talk.tw/2026birthday/",
 "mapq": "築間幸福鍋物",
 "bday": true,
-"people": 1
+"people": 1,
+"checked": "2026-12-14"
 },
 {
 "id": "bd-katsu",
@@ -799,7 +769,8 @@
 "mapq": "京都勝牛",
 "icon": "bento",
 "bday": true,
-"people": 1
+"people": 1,
+"checked": "2026-12-14"
 },
 {
 "id": "bd-xct",
@@ -955,7 +926,7 @@
 "buy": "https://s.momoshop.com.tw/s/2m7mEEp7",
 "buyName": "momo",
 "added": "2026-11-02",
-"checked": "2026-11-02",
+"checked": "2026-12-14",
 "icon": "soda"
 },
 {
@@ -978,7 +949,7 @@
 "buy": "https://s.momoshop.com.tw/s/7irrnsdI",
 "buyName": "momo",
 "added": "2026-11-02",
-"checked": "2026-11-02",
+"checked": "2026-12-14",
 "icon": "fries"
 },
 {
@@ -1000,7 +971,7 @@
 "buy": "https://s.momoshop.com.tw/s/fGsRshqE",
 "buyName": "momo",
 "added": "2026-11-02",
-"checked": "2026-11-02"
+"checked": "2026-12-14"
 },
 {
 "id": "momo-kfc-14816154",
@@ -1021,7 +992,7 @@
 "buy": "https://s.momoshop.com.tw/s/Tw9YJ8NF",
 "buyName": "momo",
 "added": "2026-11-02",
-"checked": "2026-11-02",
+"checked": "2026-12-14",
 "note": "脆雞不能指定部位"
 },
 {
@@ -1043,7 +1014,7 @@
 "buy": "https://s.momoshop.com.tw/s/B75EWSWO",
 "buyName": "momo",
 "added": "2026-11-02",
-"checked": "2026-11-02"
+"checked": "2026-12-14"
 },
 {
 "id": "momo-kfc-15711893",
@@ -1064,7 +1035,7 @@
 "buy": "https://s.momoshop.com.tw/s/x1ZFPimx",
 "buyName": "momo",
 "added": "2026-11-02",
-"checked": "2026-11-02"
+"checked": "2026-12-14"
 },
 {
 "id": "momo-kfc-14816195",
@@ -1150,28 +1121,6 @@
 "buyName": "momo",
 "added": "2026-11-02",
 "checked": "2026-11-02"
-},
-{
-"id": "711-softserve-milk",
-"brand": "7-11",
-"cat": "冰品",
-"meals": [
-"午餐",
-"晚餐",
-"宵夜"
-],
-"title": "雪淋霜奶霜飲（現擠霜淇淋加冰牛奶）",
-"price": 59,
-"orig": 69,
-"how": "門市點購",
-"ends": "2026-12-08",
-"note": "限有霜淇淋機的門市",
-"src": "https://travel.udn.com/travel/story/7186/9837076",
-"mapq": "7-11",
-"icon": "softserve",
-"people": 1,
-"added": "2026-11-03",
-"checked": "2026-11-03"
 },
 {
 "id": "kfc-16866",
@@ -1260,7 +1209,28 @@
 "checked": "2026-11-04"
 },
 {
-"id": "ss-feast5plus5",
+"id": "dominos-bogo-cola",
+"brand": "達美樂",
+"cat": "披薩",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "指定大披薩買大送大，再送大可樂",
+"price": 590,
+"people": 4,
+"gift": "買大送大",
+"how": "門市、官網或 APP 外帶外送",
+"ends": "2027-01-10",
+"note": "限指定口味；另有「我樂我樂分享餐」699 元",
+"src": "https://supertaste.tvbs.com.tw/pack/362884",
+"mapq": "達美樂",
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "ss-thigh8-179",
 "brand": "三商炸雞",
 "cat": "炸雞",
 "meals": [
@@ -1268,128 +1238,335 @@
 "晚餐",
 "宵夜"
 ],
-"title": "青花椒炸雞買 5 送 5",
-"price": 333,
-"orig": 675,
+"title": "8 塊滋汁腿排塊桶",
+"price": 179,
+"orig": 360,
 "people": 3,
 "how": "門市點餐",
-"ends": "2026-12-09",
-"note": "6 塊青花椒炸雞桶 199 元；酥炸翅腿 6 隻 169 元",
-"src": "https://www.ettoday.net/news/20261108/3267779.htm",
+"ends": "2026-12-23",
+"note": "去骨腿排肉；數量依門市",
+"src": "https://supertaste.tvbs.com.tw/pack/362884",
 "mapq": "三商炸雞",
-"added": "2026-11-09",
-"checked": "2026-11-09"
+"added": "2026-12-14",
+"checked": "2026-12-14"
 },
 {
-"id": "ss-gua-bao259",
-"brand": "三商炸雞",
-"cat": "炸雞",
+"id": "bk-snack-bogo-0101",
+"brand": "漢堡王",
+"cat": "漢堡速食",
 "meals": [
 "午餐",
 "晚餐",
 "宵夜"
 ],
-"title": "炸雞 5 塊＋刈包 2 個分享組",
-"price": 259,
+"title": "雞塊、薯條、辣薯球、洋蔥圈、飲料買一送一",
+"gift": "買一送一",
+"pct": 0.5,
 "people": 2,
-"how": "門市點餐",
-"ends": "2026-12-09",
-"note": "刈包可選是拉差泡菜豬排或經典牛丼",
-"src": "https://www.ettoday.net/news/20261108/3267779.htm",
-"mapq": "三商炸雞",
-"added": "2026-11-09",
-"checked": "2026-11-09"
+"how": "漢堡王 APP 或官網「年終吃堡狂歡」優惠券，門市出示",
+"ends": "2027-01-01",
+"note": "部分門市及外送平台不適用",
+"src": "https://supertaste.tvbs.com.tw/pack/362884",
+"mapq": "漢堡王",
+"icon": "fries",
+"added": "2026-12-14",
+"checked": "2026-12-14"
 },
 {
-"id": "hilife-1111-eggs",
-"brand": "萊爾富",
-"cat": "超商",
+"id": "bk-1plus1-49",
+"brand": "漢堡王",
+"cat": "漢堡速食",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "1+1 自由配：雞塊／薯條／辣薯球／洋蔥圈＋飲料",
+"price": 49,
+"how": "漢堡王 APP 或官網「年終吃堡狂歡」優惠券，門市出示",
+"ends": "2027-01-01",
+"note": "BBQ 培根牛肉堡等＋小薯或飲料 69 元；小華堡等 89 元",
+"src": "https://www.setn.com/News.aspx?NewsID=1940148",
+"mapq": "漢堡王",
+"icon": "burger",
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "bk-2burger129",
+"brand": "漢堡王",
+"cat": "漢堡速食",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "指定漢堡 2 個",
+"price": 129,
+"people": 2,
+"how": "漢堡王 APP 或官網「年終吃堡狂歡」優惠券，門市出示",
+"ends": "2027-01-01",
+"src": "https://supertaste.tvbs.com.tw/pack/362884",
+"mapq": "漢堡王",
+"icon": "burger",
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "21-bogo12-1230",
+"brand": "21風味館",
+"cat": "炸雞",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "時蔬雞汁飯、中薯霸、黃金飯捲等 12 款買一送一",
+"gift": "買一送一",
+"pct": 0.5,
+"people": 2,
+"how": "出示「21熟客券」優惠畫面",
+"ends": "2026-12-30",
+"note": "最低 55 元起；適用品項以券面為準",
+"src": "https://supertaste.tvbs.com.tw/pack/362884",
+"mapq": "21風味館",
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "mos-guguji-79",
+"brand": "摩斯漢堡",
+"cat": "漢堡速食",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "新咕咕雞堡或黃金塔塔鱈魚堡＋大杯冰紅茶",
+"price": 79,
+"orig": 95,
+"how": "門市點餐（12/16 起）",
+"ends": "2027-01-03",
+"src": "https://www.nownews.com/news/6897061",
+"mapq": "摩斯漢堡",
+"icon": "burger",
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "mos-shrimp-set189",
+"brand": "摩斯漢堡",
+"cat": "漢堡速食",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "摩斯炸蝦堡＋6 塊雞塊＋3 塊方塊薯餅＋大杯冰紅茶",
+"price": 189,
+"orig": 220,
+"how": "門市點餐（12/16 起）",
+"ends": "2027-01-03",
+"src": "https://www.nownews.com/news/6897061",
+"mapq": "摩斯漢堡",
+"icon": "burger",
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "mos-guava-2for99",
+"brand": "摩斯漢堡",
+"cat": "飲料",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "紅心芭樂蒟蒻冰茶／紅心芭樂蘇打任選 2 杯",
+"price": 99,
+"orig": 150,
+"people": 2,
+"how": "門市點餐",
+"ends": "2027-01-03",
+"src": "https://www.nownews.com/news/6897061",
+"mapq": "摩斯漢堡",
+"icon": "tea",
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "mos-hotdog-half",
+"brand": "摩斯漢堡",
+"cat": "漢堡速食",
 "meals": [
 "早餐",
 "午餐"
 ],
-"title": "大杯美式 38 杯＋茶葉蛋 38 顆",
-"price": 1111,
-"people": 38,
-"how": "Hi-Life VIP APP",
-"ends": "2026-12-08",
-"note": "11/11 起；大杯拿鐵 30 杯＋茶葉蛋 30 顆也是 1,111 元",
-"src": "https://www.ettoday.net/news/20261109/3268754.htm",
-"mapq": "萊爾富",
-"icon": "coffee",
-"added": "2026-11-09",
-"checked": "2026-11-09"
+"title": "MOS 熱狗第二件半價（2 件）",
+"price": 75,
+"orig": 100,
+"people": 2,
+"how": "門市點餐",
+"ends": "2027-01-03",
+"src": "https://www.nownews.com/news/6897061",
+"mapq": "摩斯漢堡",
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "mos-ricepie-coffee79",
+"brand": "摩斯漢堡",
+"cat": "甜點",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "焙茶金萱珍珠米派或抹茶紅豆米派＋中杯摩斯咖啡",
+"price": 79,
+"code": "122514",
+"how": "MOS Order APP 跨店取輸入優惠代碼",
+"ends": "2026-12-20",
+"note": "12/23～12/27 代碼 122523 聖誕雙人餐 359 元",
+"src": "https://www.nownews.com/news/6897061",
+"mapq": "摩斯漢堡",
+"icon": "dessert",
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "mos-ebi-fuku",
+"brand": "摩斯漢堡",
+"cat": "漢堡速食",
+"meals": [
+"午餐",
+"晚餐"
+],
+"title": "新品貝殼刈包「海老福堡」",
+"price": 90,
+"how": "門市點餐",
+"note": "12/2 上市；消費指定套餐送《雞塊兄弟的聖誕派對》繪本（送完為止）",
+"src": "https://www.nownews.com/news/6897061",
+"mapq": "摩斯漢堡",
+"icon": "burger",
+"hot": true,
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "coco-pearl39",
+"brand": "CoCo都可",
+"cat": "飲料",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "大杯珍珠奶茶 39 元、大杯芒果綠茶 29 元",
+"price": 39,
+"orig": 60,
+"how": "門市臨櫃或都可訂線上點餐",
+"ends": "2026-12-31",
+"note": "部分門市不適用",
+"src": "https://supertaste.tvbs.com.tw/pack/362862",
+"mapq": "CoCo都可",
+"icon": "tea",
+"hot": true,
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "coco-dec-2for85",
+"brand": "CoCo都可",
+"cat": "飲料",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "莓好雙果茶、百香雙響炮、生椰職人拿鐵任選 2 大杯",
+"price": 85,
+"people": 2,
+"how": "官方 LINE 領 12 月好友禮（每人 6 張），都可訂線上點",
+"ends": "2026-12-31",
+"src": "https://www.marieclaire.com.tw/lifestyle/taste/97362",
+"mapq": "CoCo都可",
+"icon": "tea",
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "coco-kuromi",
+"brand": "CoCo都可",
+"cat": "飲料",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "酷洛米聖誕聯名：買大杯送聯名紙杯，滿 100 元送泡棉貼紙",
+"gift": "聯名",
+"how": "全台門市臨櫃",
+"note": "保溫杯加購 499 元、針織袋 199 元；8 家主題門市含南港 LaLaport、西門町、台南南紡；數量有限",
+"src": "https://www.nownews.com/news/6895421",
+"mapq": "CoCo都可",
+"icon": "tea",
+"hot": true,
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
+},
+{
+"id": "dejeng-pickup-50",
+"brand": "得正",
+"cat": "飲料",
+"meals": [
+"午餐",
+"晚餐",
+"宵夜"
+],
+"title": "你訂自取滿 299 元折 50 元（滿 199 折 20）",
+"price": 50,
+"how": "你訂平台自取",
+"ends": "2026-12-25",
+"note": "外送滿 599 折 30、滿 799 折 40",
+"src": "https://supertaste.tvbs.com.tw/pack/362862",
+"mapq": "得正",
+"icon": "tea",
+"people": 1,
+"added": "2026-12-14",
+"checked": "2026-12-14"
 }
 ],
 "removed": [
 {
-"brand": "石二鍋",
-"title": "火鍋套餐免費升級盤（加 LINE 好友領券）",
-"why": "已過期"
-},
-{
-"brand": "珍煮丹",
-"title": "大杯純茶任選 2 杯 69 元",
-"why": "已過期"
-},
-{
-"brand": "丸亀製麵",
-"title": "蛋仔派對聯名套餐：豆皮烏龍麵＋炸雞＋炸白身魚",
-"why": "已過期"
-},
-{
-"brand": "CoCo都可",
-"title": "可可甜心珍奶、葡萄柚果粒茶等 4 款大杯任選 2 杯",
-"why": "已過期"
-},
-{
-"brand": "Uber Eats",
-"title": "首筆外帶自取滿 149 元 4 折（單筆最高折 90 元）",
-"why": "已過期"
-},
-{
-"brand": "肯德基",
-"title": "原味蛋撻＋小杯冰無糖綠茶",
+"brand": "全家",
+"title": "2 顆茶葉蛋＋小杯熱美式",
 "why": "已過期"
 },
 {
 "brand": "全家",
-"title": "霜淇淋晚間單支 29 元",
-"why": "已過期"
-},
-{
-"brand": "春囍打邊爐",
-"title": "身分證號碼中 1、2、6、8 任 3 碼送 30 隻蝦，4 碼送 50 隻",
+"title": "2 顆茶葉蛋＋小杯熱拿鐵",
 "why": "已過期"
 },
 {
 "brand": "7-11",
-"title": "週一快樂咖啡日：大杯燕麥拿鐵等任選 2 杯",
+"title": "雪淋霜奶霜飲（現擠霜淇淋加冰牛奶）",
 "why": "已過期"
 },
 {
-"brand": "摩斯漢堡",
-"title": "黃金塔塔鱈魚堡＋大杯冰紅茶",
+"brand": "三商炸雞",
+"title": "青花椒炸雞買 5 送 5",
 "why": "已過期"
 },
 {
-"brand": "摩斯漢堡",
-"title": "超級大麥薑燒珍珠堡＋大杯冰紅茶",
+"brand": "三商炸雞",
+"title": "炸雞 5 塊＋刈包 2 個分享組",
 "why": "已過期"
 },
 {
-"brand": "摩斯漢堡",
-"title": "摩斯炸蝦堡＋大杯冰紅茶",
-"why": "已過期"
-},
-{
-"brand": "摩斯漢堡",
-"title": "指定飲料加 10 元多一杯",
-"why": "已過期"
-},
-{
-"brand": "麻古茶坊",
-"title": "foodpanda 全品項滿 260 元折 80 元",
+"brand": "萊爾富",
+"title": "大杯美式 38 杯＋茶葉蛋 38 顆",
 "why": "已過期"
 }
 ]
